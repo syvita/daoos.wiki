@@ -1,4 +1,4 @@
-Meet the daoOS team:
+### Meet the daoOS team
    
 
                     
