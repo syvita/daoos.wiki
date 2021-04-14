@@ -12,5 +12,5 @@
  | GMT             | MarianFloyd#8774           |                        |              |                      |
  | GMT             | tarun#3335                 |                        |              |                      |
  | GMT             | JMKJR#1579                 |                        |              |                      | 
- | GMT             | friedger Ӿ#0185            |                        |              |                      |
- | GMT+2           | lnow#4130                  | lnow                   |              | Data architecture, Data processing, DevOps, Clarity |
+ | GMT             | friedger Ӿ#0185            | friedger               |  Developer   | clarity, javascript, kotlin |
+ | GMT+2           | lnow#4130                  | lnow                   |              | Data architecture, Data processing, DevOps, Clarity|
