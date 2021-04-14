@@ -14,4 +14,4 @@
  | GMT             | tarun#3335                 |                        |              |                      |
  | GMT             | JMKJR#1579                 |                        |              |                      | 
  | GMT             | friedger Ӿ#0185            |                        |              |                      |
- | GMT             | lnow#4130                  | Lukasz Nowicki         |              |                      |
+ | GMT+2           | lnow#4130                  | lnow                   |              | Data architecture, Data processing, DevOps, Clarity |
