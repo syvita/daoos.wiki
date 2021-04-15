@@ -2,7 +2,7 @@
    
 
                     
- | **Time Zone **  | **Discord  Handle**        | **Github Handle **     | **Role **     | **Skills **          |
+ | **Time Zone**  | **Discord  Handle**        | **Github Handle**     | **Role**     | **Skills**          |
  | ---------       | ---------------            | -------------          | -----------   | -------------------  |
  | GMT             | drewf#4661                 |                        |               |                      |
  | GMT+5           | Asma Rana#3142             | asma-rana              | Scrum Master  | BA, QA, Multi Cloud Architect|
