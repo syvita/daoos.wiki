@@ -5,7 +5,7 @@
  | **Time Zone **  | **Discord  Handle**        | **Github Handle **     | **Role **    | **Skills **          |
  | ---------       | ---------------            | -------------          | -----------  | -------------------  |
  | GMT             | drewf#4661                 |                        |              |                      |
- | GMT+5           | Asma Rana#3142             | asma-rana              | Scrum Master |                      |
+ | GMT+5           | Asma Rana#3142             | asma-rana              | Scrum Master | BA, QA, Multi Cloud Architect|
  | GMT             | Werner3141 8472_42#8516    | Werner 314159265359879 |              |                      |
  | GMT+2           | CryptoPanter#5020          | cryptopanter           |  Architect   | Product Design, Architecture,Logic Development |
  | GMT+1           | pxydn#4359                 | pxydn                  |              |                      |
