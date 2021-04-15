@@ -2,7 +2,7 @@
    
 
                     
- | **Time Zone**  | **Discord  Handle**        | **Github Handle**     | **Role**     | **Skills**          |
+ | **Time Zone**   | **Discord  Handle**        | **Github Handle**      | **Role**      | **Skills**          |
  | ---------       | ---------------            | -------------          | -----------   | -------------------  |
  | GMT             | drewf#4661                 |                        |               |                      |
  | GMT+5           | Asma Rana#3142             | asma-rana              | Scrum Master  | BA, QA, Multi Cloud Architect|
@@ -13,4 +13,4 @@
  | GMT-7           | tarun#3335                 | vtrblock               | Developer /UX | JS,React, Typescript, Figma, clarity(still learning)|                     
  | GMT-4           | JMKJR#1579                 | JMKJR                  |  Developer    |  Typescript/js, React, Express/hapi, Python                   | 
  | GMT             | friedger Ӿ#0185            | friedger               |  Developer    | clarity, javascript, kotlin |
- | GMT+2           | lnow#4130                  | lnow                   |               | Data architecture, Data processing, DevOps, Clarity|
+ | GMT+2           | lnow#4130                  | lnow                   |  Developer    | Data architecture, Data processing, DevOps, Clarity|
