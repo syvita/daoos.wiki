@@ -10,7 +10,7 @@
  | GMT+2           | CryptoPanter#5020          | cryptopanter           |  Architect    | Product Design, Architecture,Logic Development |
  | GMT+1           | pxydn#4359                 | pxydn                  |               |                      |
  | GMT             | MarianFloyd#8774           |                        |               |                      |
- | GMT             | tarun#3335                 |                        |               |                      |
+ | GMT-7           | tarun#3335                 | vtrblock               | Developer /UX | JS,React, Typescript, Figma, clarity(still learning)|                     
  | GMT-4           | JMKJR#1579                 | JMKJR                  |  Developer    |  Typescript/js, React, Express/hapi, Python                   | 
  | GMT             | friedger Ӿ#0185            | friedger               |  Developer    | clarity, javascript, kotlin |
  | GMT+2           | lnow#4130                  | lnow                   |               | Data architecture, Data processing, DevOps, Clarity|
