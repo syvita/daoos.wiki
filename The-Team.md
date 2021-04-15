@@ -2,15 +2,15 @@
    
 
                     
- | **Time Zone **  | **Discord  Handle**        | **Github Handle **     | **Role **    | **Skills **          |
- | ---------       | ---------------            | -------------          | -----------  | -------------------  |
- | GMT             | drewf#4661                 |                        |              |                      |
- | GMT+5           | Asma Rana#3142             | asma-rana              | Scrum Master | BA, QA, Multi Cloud Architect|
- | GMT             | Werner3141 8472_42#8516    | Werner 314159265359879 |              |                      |
- | GMT+2           | CryptoPanter#5020          | cryptopanter           |  Architect   | Product Design, Architecture,Logic Development |
- | GMT+1           | pxydn#4359                 | pxydn                  |              |                      |
- | GMT             | MarianFloyd#8774           |                        |              |                      |
- | GMT             | tarun#3335                 |                        |              |                      |
- | GMT             | JMKJR#1579                 | JMKJR                  |              |                      | 
- | GMT             | friedger Ӿ#0185            | friedger               |  Developer   | clarity, javascript, kotlin |
- | GMT+2           | lnow#4130                  | lnow                   |              | Data architecture, Data processing, DevOps, Clarity|
+ | **Time Zone **  | **Discord  Handle**        | **Github Handle **     | **Role **     | **Skills **          |
+ | ---------       | ---------------            | -------------          | -----------   | -------------------  |
+ | GMT             | drewf#4661                 |                        |               |                      |
+ | GMT+5           | Asma Rana#3142             | asma-rana              | Scrum Master  | BA, QA, Multi Cloud Architect|
+ | GMT+1           | Werner3141 8472_42#8516    | Werner 314159265359879 | UI/UX Engineer|  Analytical/critical thinker, teacher/learner & jack of all trades|
+ | GMT+2           | CryptoPanter#5020          | cryptopanter           |  Architect    | Product Design, Architecture,Logic Development |
+ | GMT+1           | pxydn#4359                 | pxydn                  |               |                      |
+ | GMT             | MarianFloyd#8774           |                        |               |                      |
+ | GMT             | tarun#3335                 |                        |               |                      |
+ | GMT             | JMKJR#1579                 | JMKJR                  |               |                      | 
+ | GMT             | friedger Ӿ#0185            | friedger               |  Developer    | clarity, javascript, kotlin |
+ | GMT+2           | lnow#4130                  | lnow                   |               | Data architecture, Data processing, DevOps, Clarity|
