@@ -1,1 +1,0 @@
-In this section, you can find useful contexts related to design concepts, project logics, proof of concept, architectural diagrams, smart-contract analysis, and other useful materials regarding design approach. 
