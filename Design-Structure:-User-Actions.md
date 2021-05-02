@@ -1,4 +1,4 @@
-These are the actions that need to happen  on server side (per the story map):
+These are the actions that need to happen  on user side (per the story map):
 - user registration/auth/profile - all members
 - invite new members - all members
 - list members - all members
